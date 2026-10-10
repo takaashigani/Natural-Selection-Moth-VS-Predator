@@ -10,10 +10,12 @@
         color-scheme: dark;
         --bg: #000000;
         --panel: #1f1f1f;
-        --panel-2: #242424;
+        --panel-2: #282828;
         --text: #f2f4f8;
         --muted: #aab3c2;
         --accent: #494949;
+		--button: #444444;
+		--button-active: #3a3a3a;
       }
 
       * {
@@ -53,12 +55,9 @@
       }
 
       .panel {
-        background: rgba(23, 27, 34, 0.9);
-        border-radius: 5px;
-        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+        background: var(--panel);
         padding: 14px;
         margin-bottom: 14px;
-        backdrop-filter: blur(6px);
       }
 
       .stats {
@@ -69,7 +68,6 @@
 
       .stat {
         background: var(--panel-2);
-        border-radius: 5px;
         padding: 12px 14px;
         min-height: 72px;
       }
@@ -97,7 +95,6 @@
 
       .control {
         background: var(--panel-2);
-        border-radius: 5px;
         padding: 12px 12px 10px;
       }
 
@@ -132,9 +129,8 @@
 
       button {
         appearance: none;
-        background: rgba(23, 27, 34, 0.9);
+        background: var(--button);
         color: var(--text);
-        border-radius: 12px;
         padding: 10px 14px;
         font-size: 14px;
         font-weight: 700;
@@ -144,8 +140,7 @@
       }
 
       button:hover {
-        border-color: #3a465c;
-        background: rgba(50, 59, 75, 0.9);
+        background: var(--button-active);
       }
 
       .hint {
@@ -164,7 +159,6 @@
 
       canvas {
         border: 1px solid #2a3140;
-        border-radius: 14px;
         display: block;
         width: 600px;
         height: auto;
